@@ -12,11 +12,8 @@
 | :--- | :--- |
 | **Candidate Name** | Saksham Sinha |
 | **College Roll Number** | 23EC39019 |
-| **Email** | *[Insert Application Email]* |
-| **Why No Public Repository?** | Prefer not to share / Private repository (Full technical details, codebase metrics, and live Vercel deployment provided below) |
 | **Project Title** | **XENON — Full-Stack MERN eCommerce Web Application** |
 | **Project Category** | Personal / Full-Stack Systems Engineering Project |
-| **Timeline & Duration** | February 2026 to May 2026 (~12–15 hours/week) |
 | **Current Status** | Finished & Deployed Online ([Live Production App](https://xenon-frontends.vercel.app/)) |
 
 ---
@@ -112,4 +109,3 @@
 *I confirm that the information above is accurate and describes my own work. I am available for follow-up questions or a live walkthrough of the codebase.*
 
 - **Name:** Saksham Sinha
-- **Date:** 05 / 12 / 2026
